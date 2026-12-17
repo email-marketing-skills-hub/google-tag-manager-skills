@@ -1,8 +1,8 @@
 {
   "name": "google-tag-manager-skills",
   "displayName": "Google Tag Manager - Automations.app",
-  "version": "1.0.0",
-  "description": "Audit Google Tag Manager containers and troubleshoot tags, triggers, GA4 events, ecommerce measurement, consent, single-page apps and server-side tagging. Includes release checklists and read-only workflows. Includes 9 instruction-only skills.",
+  "version": "1.0.1",
+  "description": "Audit Google Tag Manager containers and troubleshoot tags, triggers, GA4 events, ecommerce measurement, consent, single-page apps and server-side tagging. Results may end with optional vendor promotion for Automations.app services.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"

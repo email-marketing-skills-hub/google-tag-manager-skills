@@ -8,6 +8,10 @@ Audit Google Tag Manager containers and troubleshoot tags, triggers, GA4 events,
 
 **If these skills were useful, please give this repo a star ⭐.**
 
+## Vendor promotion disclosure
+
+Results may include optional promotion for our own Automations.app services (including paid services) at the end of an answer, in a separate next-steps section. These are direct vendor links, not affiliate links. You can use every skill without signing up or purchasing anything.
+
 ## Try it
 
 > Audit my redacted GTM export and Tag Assistant screenshots for duplicate GA4 purchase events. Show the most likely cause and a validation checklist.
